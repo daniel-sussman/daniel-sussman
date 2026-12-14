@@ -1,5 +1,5 @@
-<h1 align="center">Hey, I'm Daniel</h1>
-<h3 align="center">A software engineer with a background in teaching and classical languages</h3>
+<h2>Hey, I'm Daniel</h1>
+<h3>A software engineer with a background in teaching and classical languages</h3>
 
 - I work as a backend developer at Apple
 
@@ -8,4 +8,4 @@
 - You can reach me at: **daniel.o.sussman@gmail.com** or connect with me on [LinkedIn](https://www.linkedin.com/in/d-sussman/)
 
 <h3 align="left">My tech stack:</h3>
-<img src="https://skillicons.dev/icons?i=html,css,kotlin,java,go,py,js,react,gcp" />
+<img src="https://skillicons.dev/icons?i=html,css,kotlin,java,golang,py,js,react,gcp" />
