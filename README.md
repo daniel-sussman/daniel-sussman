@@ -8,4 +8,4 @@
 - You can reach me at: **daniel.o.sussman@gmail.com** or connect with me on [LinkedIn](https://www.linkedin.com/in/d-sussman/)
 
 <h3 align="left">My tech stack:</h3>
-<img src="https://skillicons.dev/icons?i=kotlin,java,golang,py,gcp,js,react,html,css" />
+<img src="https://skillicons.dev/icons?i=kotlin,java,golang,py,k8s,gcp,js,react,html,css" />
